@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPACESOLUTIONS.AI - AI Automatizácia Biznisu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script type="module" crossorigin src="/assets/index-D4fy8y0I.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B-6I2taf.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-rocket"></i>
+          <span>SPACESOLUTIONS.AI</span>
+        </div>
+        <div class="nav-menu">
+          <a href="#home" class="nav-link">Domov</a>
+          <a href="#services" class="nav-link">Služby</a>
+          <a href="#about" class="nav-link">O nás</a>
+          <a href="#pricing" class="nav-link">Cenník</a>
+          <a href="#contact" class="nav-link cta-button">Kontakt</a>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-background">
+        <div class="floating-elements">
+          <div class="floating-element"></div>
+          <div class="floating-element"></div>
+          <div class="floating-element"></div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Transformujte váš biznis s 
+            <span class="gradient-text">AI automatizáciou</span>
+          </h1>
+          <p class="hero-subtitle">
+            Revolučné AI riešenia pre lead generation, CRM integrácie a automatizáciu procesov. 
+            Zvýšte efektivitu o 300% a nechajte AI pracovať za vás.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn-primary" onclick="scrollToContact()">
+              <i class="fas fa-rocket"></i>
+              Začať teraz
+            </button>
+            <button class="btn-secondary">
+              <i class="fas fa-play"></i>
+              Pozrieť demo
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Spokojných klientov</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">300%</span>
+              <span class="stat-label">Zvýšenie efektivity</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">AI podpora</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Naše AI riešenia</h2>
+          <p class="section-subtitle">Komplexné automatizačné služby pre moderný biznis</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3>AI Chat Lead Generation</h3>
+            <p>Inteligentné chatboty, ktoré automaticky generujú a kvalifikujú leads 24/7. Zvýšte konverzie o 250%.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Automatická kvalifikácia leadov</li>
+              <li><i class="fas fa-check"></i> Personalizované konverzácie</li>
+              <li><i class="fas fa-check"></i> Multilingual podpora</li>
+            </ul>
+          </div>
+          <div class="service-card featured">
+            <div class="service-badge">Najpopulárnejšie</div>
+            <div class="service-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>CRM Integrácie</h3>
+            <p>Bezproblémové prepojenie všetkých vašich systémov s AI automatizáciou pre maximálnu efektivitu.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Automatická synchronizácia dát</li>
+              <li><i class="fas fa-check"></i> Prediktívna analytika</li>
+              <li><i class="fas fa-check"></i> Custom integrácie</li>
+            </ul>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-robot"></i>
+            </div>
+            <h3>Biznis Automatizácia</h3>
+            <p>Kompletná automatizácia vašich procesov pomocou pokročilých AI algoritmov a machine learning.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Workflow automatizácia</li>
+              <li><i class="fas fa-check"></i> Inteligentné reporty</li>
+              <li><i class="fas fa-check"></i> Prediktívne modelovanie</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2 class="section-title">Prečo SPACESOLUTIONS.AI?</h2>
+            <p class="about-description">
+              Sme tím expertov na AI a automatizáciu s viac ako 10-ročnými skúsenosťami. 
+              Naša misia je transformovať spôsob, akým firmy pracujú pomocou najnovších AI technológií.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="feature-icon">
+                  <i class="fas fa-brain"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>AI Expertise</h4>
+                  <p>Špičkoví AI inžinieri a data scientists</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="feature-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>Bezpečnosť</h4>
+                  <p>Enterprise-grade zabezpečenie a GDPR compliance</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="feature-icon">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="feature-content">
+                  <h4>Výsledky</h4>
+                  <p>Priemerné zvýšenie ROI o 400% za prvý rok</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual">
+            <div class="tech-grid">
+              <div class="tech-item">AI</div>
+              <div class="tech-item">ML</div>
+              <div class="tech-item">NLP</div>
+              <div class="tech-item">API</div>
+              <div class="tech-item">CRM</div>
+              <div class="tech-item">BOT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Cenové plány</h2>
+          <p class="section-subtitle">Vyberte si plán, ktorý najlepšie vyhovuje vašim potrebám</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Starter</h3>
+              <div class="price">
+                <span class="currency">€</span>
+                <span class="amount">299</span>
+                <span class="period">/mesiac</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Základný AI chatbot</li>
+              <li><i class="fas fa-check"></i> 1 CRM integrácia</li>
+              <li><i class="fas fa-check"></i> 1000 konverzácií/mesiac</li>
+              <li><i class="fas fa-check"></i> Email podpora</li>
+            </ul>
+            <button class="pricing-btn">Vybrať plán</button>
+          </div>
+          <div class="pricing-card featured">
+            <div class="pricing-badge">Odporúčané</div>
+            <div class="pricing-header">
+              <h3>Professional</h3>
+              <div class="price">
+                <span class="currency">€</span>
+                <span class="amount">799</span>
+                <span class="period">/mesiac</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Pokročilý AI systém</li>
+              <li><i class="fas fa-check"></i> Neobmedzené integrácie</li>
+              <li><i class="fas fa-check"></i> 10,000 konverzácií/mesiac</li>
+              <li><i class="fas fa-check"></i> Prediktívna analytika</li>
+              <li><i class="fas fa-check"></i> 24/7 podpora</li>
+            </ul>
+            <button class="pricing-btn">Vybrať plán</button>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Enterprise</h3>
+              <div class="price">
+                <span class="currency">€</span>
+                <span class="amount">1999</span>
+                <span class="period">/mesiac</span>
+              </div>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Custom AI riešenia</li>
+              <li><i class="fas fa-check"></i> Neobmedzené všetko</li>
+              <li><i class="fas fa-check"></i> Dedicated AI tím</li>
+              <li><i class="fas fa-check"></i> White-label riešenia</li>
+              <li><i class="fas fa-check"></i> Prioritná podpora</li>
+            </ul>
+            <button class="pricing-btn">Kontaktovať</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-info">
+            <h2 class="section-title">Začnite svoju AI transformáciu už dnes</h2>
+            <p class="contact-description">
+              Nechajte nás analyzovať váš biznis a navrhnúť personalizované AI riešenie. 
+              Bezplatná konzultácia a analýza potenciálu.
+            </p>
+            <div class="contact-benefits">
+              <div class="benefit">
+                <i class="fas fa-gift"></i>
+                <span>Bezplatná konzultácia v hodnote €500</span>
+              </div>
+              <div class="benefit">
+                <i class="fas fa-clock"></i>
+                <span>Implementácia do 30 dní</span>
+              </div>
+              <div class="benefit">
+                <i class="fas fa-money-bill-wave"></i>
+                <span>ROI garancia alebo peniaze späť</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-container">
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name">Meno a priezvisko *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="company">Spoločnosť</label>
+                <input type="text" id="company" name="company">
+              </div>
+              <div class="form-group">
+                <label for="phone">Telefón</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              <div class="form-group">
+                <label for="service">Záujem o službu</label>
+                <select id="service" name="service">
+                  <option value="">Vyberte službu</option>
+                  <option value="chat-lead">AI Chat Lead Generation</option>
+                  <option value="crm">CRM Integrácie</option>
+                  <option value="automation">Biznis Automatizácia</option>
+                  <option value="custom">Custom riešenie</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Správa</label>
+                <textarea id="message" name="message" rows="4" placeholder="Opíšte vaše potreby a ciele..."></textarea>
+              </div>
+              <button type="submit" class="submit-btn">
+                <i class="fas fa-paper-plane"></i>
+                Odoslať žiadosť
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <i class="fas fa-rocket"></i>
+            <span>SPACESOLUTIONS.AI</span>
+          </div>
+          <div class="footer-links">
+            <a href="#privacy">Ochrana súkromia</a>
+            <a href="#terms">Podmienky</a>
+            <a href="#support">Podpora</a>
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 SPACESOLUTIONS.AI. Všetky práva vyhradené.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+</body>
+</html>
